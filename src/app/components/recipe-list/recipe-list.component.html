@@ -41,7 +41,7 @@
 
             <div class="image-wrapper">
                 <!-- הוספת תווים Unicode לדוגמה -->
-                <img [src]="'http://16.192.7.177:5000' + (recipe.image_url || recipe.image_original_url)"
+                <img [src]="'http://127.0.0.1:5000' + (recipe.image_url || recipe.image_original_url)"
                     [alt]="recipe.title"
                      onerror="this.src='10.jpg';" 
                       [routerLink]="['/recipes', recipe.id]"
